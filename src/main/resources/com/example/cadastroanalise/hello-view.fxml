@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.cadastroanalise.HelloController"
+      spacing="10" alignment="CENTER" style="-fx-padding: 20;">
+
+    <Label text="Cadastro de Pessoa" style="-fx-font-size: 18px;"/>
+
+    <TextField fx:id="txtNome" promptText="Nome"/>
+
+    <TextField fx:id="txtIdade" promptText="Idade"/>
+
+    <ComboBox fx:id="cbSexo" promptText="Sexo"/>
+
+    <CheckBox fx:id="chkEsportes" text="Gosta de praticar esportes"/>
+
+    <Button text="Analisar" onAction="#onAnalisarClick"
+            style="-fx-padding: 8 20; -fx-font-size: 14px;"/>
+
+    <Label fx:id="lblResultado" style="-fx-font-size: 14px; -fx-text-alignment: center;"/>
+
+</VBox>
